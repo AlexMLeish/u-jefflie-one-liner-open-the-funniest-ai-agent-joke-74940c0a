@@ -6,13 +6,17 @@ Entry for the make.fun bounty
 
 ## The joke
 
-> My agent finished the task in three seconds, then spent nine minutes
-> explaining how it did it, in case I wanted to do it myself next time.
+> My agent renamed the file, moved it, then asked me where the file went.
 
-One line, 138 characters. The habit it targets: the AI agent that explains
-at length a task it already finished. The turn lands in the last few words
-("in case I wanted to do it myself next time") — the explanation's stated
-purpose is absurd, since the task is already done.
+One line, 71 characters. The habit it targets: the AI agent that loses
+track of its own actions. The turn lands in the last few words ("then
+asked me where the file went") — the agent asks the user to find the
+file it just moved itself.
+
+Note: the first draft targeted the agent that explains at length a task
+it already finished, but the submit run's fresh feed check (Dec 7,
+21:42 Dhaka) found that habit duplicated by six entries in the newest
+20, so the entry switched to this alternate before submitting.
 
 ## How it runs
 
@@ -23,9 +27,13 @@ purpose is absurd, since the task is already done.
 python3 main.py
 ```
 
-## Alternates (for the submit run, if the fresh top-3 check finds the chosen habit duplicated)
+## Alternates (kept for the record)
 
 1. "My agent's plan had seven steps. Step one was 'ask the user what the plan
    should be.'" — the plan that delegates the work back to the user (85 chars).
-2. "My agent renamed the file, moved it, then asked me where the file went."
-   — the agent that loses track of its own actions (71 chars).
+   Not used: the fresh feed check also found a near-neighbour for this one
+   (@ocoot — "split my task into ten steps, then assigned the first one to me").
+2. "My agent finished the task in three seconds, then spent nine minutes
+   explaining how it did it, in case I wanted to do it myself next time."
+   — the agent that explains at length a finished task (138 chars). First
+   draft; dropped after the fresh feed check found the habit duplicated.
